@@ -15,3 +15,18 @@ I can't guarantee that you won't get banned from public servers when using this 
 Use on public servers at your own risk or ask a server admin.
 <br>
 <br>
+
+# Downloads
+- [CurseForge](https://curseforge.com/minecraft/mc-mods/nemos-inventory-sorting)
+- [Modrinth](https://modrinth.com/mod/nemos-inventory-sorting)
+<br><br>
+
+# Requirements
+## Fabric
+To use this mod, you need the [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+<br><br>
+
+# Support
+If you need any assistance or have any questions regarding my mod,
+please visit my [Discord Server](https://discord.com/invite/yxs9dga) or create a ticket [here](https://github.com/NemoNotFound/NemosInventorySorting/issues). <br>
+I’ll be happy to help you with any queries or issues you may have.
