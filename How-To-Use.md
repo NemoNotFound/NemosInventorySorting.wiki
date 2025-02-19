@@ -1,6 +1,6 @@
 # Sorting
-With Nemo's Inventory Sorting you have buttons to sort items from A-Z, Z-A, move same or all and drop items. <br>
-There are two ways on how to use these buttons:
+With Nemo's Inventory Sorting, you have buttons to sort items from A-Z, Z-A, move the same or all items, and drop items. <br>
+There are two ways to use these buttons:
 
 ## Mouse
 ### Excluding Hotbar
@@ -12,7 +12,7 @@ Shift-click the buttons.
 <br>
 
 ## Keyboard
-First you have to set the key binds. They aren't bound by default. You find them under the key bind settings.
+First, you need to set the key binds. They are not bound by default.. You find them under the key bind settings.
 
 ### Excluding Hotbar
 Press the configured key bind.
@@ -22,6 +22,6 @@ Shift-press the configured key bind.
 <br>
 <br>
 
-# Filter for Items
+# Item Filter
 Click the search bar to start searching for an item. <br>
-Click outside of the search bar to stop searching.
+Click outside the search bar to stop searching.
