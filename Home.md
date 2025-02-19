@@ -9,7 +9,7 @@ Also highlight items in containers by typing the name!
 **Note:** If you're a dark mode enthusiast, you can use the built-in dark mode resource pack.
 <br>
 
-### DISCLAIMER <br>
+### Disclaimer <br>
 This mod works on the client side only, which gives you an advantage over other players. <br>
 I can't guarantee that you won't get banned from public servers when using this mod on them. <br>
 Use on public servers at your own risk or ask a server admin.
