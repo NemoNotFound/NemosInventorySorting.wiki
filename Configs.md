@@ -5,7 +5,7 @@ There, you'll find a list of configs structured as follows:
 ```
 [
   {
-    "componentName": "sort_alphabetically_container",
+    "componentName": "sort_alphabetically_container", 
     "isEnabled": true,
     "xOffset": 40,
     "yOffset": 5,
@@ -30,6 +30,8 @@ There, you'll find a list of configs structured as follows:
   - Defines the component's width.
 - **height**
   - Defines the component's height.
+- **comment**
+  - Says hello, world! (:
 <br><br>
 
 
