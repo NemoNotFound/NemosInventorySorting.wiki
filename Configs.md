@@ -30,8 +30,6 @@ There, you'll find a list of configs structured as follows:
   - Defines the component's width.
 - **height**
   - Defines the component's height.
-- **comment**
-  - Says hello, world! (:
 <br><br>
 
 
