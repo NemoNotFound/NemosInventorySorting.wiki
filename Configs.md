@@ -25,7 +25,7 @@ There, you'll find a list of configs structured as follows:
 - **xOffset**
   - Sets the X offset, starting from the left side.
 - **yOffset**
-  - Sets the > offset, starting from the top.
+  - Sets the Y offset, starting from the top.
 - **width**
   - Defines the component's width.
 - **height**
