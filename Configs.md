@@ -1,5 +1,5 @@
 # Structure
-The configs are stored in a JSON file under 'configs/nemos-inventory-sorting'. <br>
+The configs are stored in a JSON file under `configs/nemos-inventory-sorting`. <br>
 There, you'll find a list of configs structured as follows:
 
 ```
@@ -146,3 +146,12 @@ There, you'll find a list of configs structured as follows:
   }
 ]
 ```
+
+# Reset Config
+## Partial Reset
+To partially reset the config, manually update the values using the default config (see above).
+
+## Complete Reset
+To completely reset the config, either update the values using the default config or simply delete the `config.json` file located in `configs/nemos-inventory-sorting`. <br>
+If there is no config file, the default values will be taken. 
+After restarting Minecraft, the config file will be generated again.
