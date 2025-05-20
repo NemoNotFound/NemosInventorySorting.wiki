@@ -5,7 +5,7 @@ There, you'll find a list of configs structured as follows:
 ```
 [
   {
-    "componentName": "drop_all_container",
+    "componentName": "sort_alphabetically_container",
     "isEnabled": true,
     "xOffset": 82,
     "yOffset": 5,
@@ -18,19 +18,19 @@ There, you'll find a list of configs structured as follows:
 
 ## Config Fields
 - **componentName**
-  - Specifies which component should be configured.
-  - If the name doesn't match any pre-configured name, the config will be ignored.
+    - Specifies which component should be configured.
+    - If the name doesn't match any pre-configured name, the config will be ignored.
 - **isEnabled**
-  - Determines whether the component is enabled (visible) or not.
+    - Determines whether the component is enabled (visible) or not.
 - **xOffset**
-  - Sets the X offset, starting from the left side.
+    - Sets the X offset, starting from the left side.
 - **yOffset**
-  - Sets the Y offset, starting from the top.
+    - Sets the Y offset, starting from the top.
 - **width**
-  - Defines the component's width.
+    - Defines the component's width.
 - **height**
-  - Defines the component's height.
-<br><br>
+    - Defines the component's height.
+      <br><br>
 
 
 # Default Config
@@ -38,7 +38,7 @@ There, you'll find a list of configs structured as follows:
 ```
 [
   {
-    "componentName": "drop_all_container",
+    "componentName": "sort_alphabetically_container",
     "isEnabled": true,
     "xOffset": 82,
     "yOffset": 5,
@@ -46,7 +46,7 @@ There, you'll find a list of configs structured as follows:
     "height": 11
   },
   {
-    "componentName": "move_all_container",
+    "componentName": "sort_alphabetically_descending_container",
     "isEnabled": true,
     "xOffset": 100,
     "yOffset": 5,
@@ -62,7 +62,7 @@ There, you'll find a list of configs structured as follows:
     "height": 11
   },
   {
-    "componentName": "sort_alphabetically_container",
+    "componentName": "move_all_container",
     "isEnabled": true,
     "xOffset": 136,
     "yOffset": 5,
@@ -70,7 +70,7 @@ There, you'll find a list of configs structured as follows:
     "height": 11
   },
   {
-    "componentName": "sort_alphabetically_descending_container",
+    "componentName": "drop_all_container",
     "isEnabled": true,
     "xOffset": 154,
     "yOffset": 5,
@@ -78,14 +78,14 @@ There, you'll find a list of configs structured as follows:
     "height": 11
   },
   {
-    "componentName": "drop_all_container_inventory",
+    "componentName": "sort_alphabetically_container_inventory",
     "isEnabled": true,
     "xOffset": 82,
     "width": 11,
     "height": 11
   },
   {
-    "componentName": "move_all_container_inventory",
+    "componentName": "sort_alphabetically_descending_container_inventory",
     "isEnabled": true,
     "xOffset": 100,
     "width": 11,
@@ -99,21 +99,21 @@ There, you'll find a list of configs structured as follows:
     "height": 11
   },
   {
-    "componentName": "sort_alphabetically_container_inventory",
-    "isEnabled": true,
-    "xOffset": 136,
-    "width": 11,
-    "height": 11
-  },
-  {
-    "componentName": "sort_alphabetically_descending_container_inventory",
+    "componentName": "drop_all_container_inventory",
     "isEnabled": true,
     "xOffset": 154,
     "width": 11,
     "height": 11
   },
   {
-    "componentName": "drop_all_inventory",
+    "componentName": "move_all_container_inventory",
+    "isEnabled": true,
+    "xOffset": 136,
+    "width": 11,
+    "height": 11
+  },
+  {
+    "componentName": "sort_alphabetically_inventory",
     "isEnabled": true,
     "xOffset": 127,
     "yOffset": 65,
@@ -121,7 +121,7 @@ There, you'll find a list of configs structured as follows:
     "height": 11
   },
   {
-    "componentName": "sort_alphabetically_inventory",
+    "componentName": "sort_alphabetically_descending_inventory",
     "isEnabled": true,
     "xOffset": 142,
     "yOffset": 65,
@@ -129,7 +129,7 @@ There, you'll find a list of configs structured as follows:
     "height": 11
   },
   {
-    "componentName": "sort_alphabetically_descending_inventory",
+    "componentName": "drop_all_inventory",
     "isEnabled": true,
     "xOffset": 157,
     "yOffset": 65,
@@ -139,9 +139,9 @@ There, you'll find a list of configs structured as follows:
   {
     "componentName": "item_filter",
     "isEnabled": true,
-    "xOffset": 89,
+    "xOffset": 96,
     "yOffset": -16,
-    "width": 84,
+    "width": 77,
     "height": 15
   }
 ]
@@ -153,5 +153,5 @@ To partially reset the config, manually update the values using the default conf
 
 ## Complete Reset
 To completely reset the config, either update the values using the default config or simply delete the `config.json` file located in `configs/nemos-inventory-sorting`. <br>
-If there is no config file, the default values will be taken. 
+If there is no config file, the default values will be taken.
 After restarting Minecraft, the config file will be generated again.
