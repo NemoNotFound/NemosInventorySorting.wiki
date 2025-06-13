@@ -9,16 +9,13 @@ You can even filter and highlight items in containers by typing part of their na
 
 > 💡 **Tip:** If you're a dark mode enthusiast, you can use the built-in dark mode resource pack.
 
-<br><br>
-
 ### ⚠ Disclaimer
 
 This is a **client-only mod**, which means it can give you an advantage over other players.  
 Using it on public servers *may* get you banned depending on the server’s rules.  
-Use at your own risk — or check with the server admins beforehand.  
-<br><br>
+Use at your own risk — or check with the server admins beforehand.
 
-# Compatibility
+### Compatibility
 
 Nemo's Inventory Sorting is compatible with **Iron Chests** *(since version 1.11)*.  
 <br><br>
